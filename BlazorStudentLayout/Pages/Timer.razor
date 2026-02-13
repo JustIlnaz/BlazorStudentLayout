@@ -1,0 +1,31 @@
+@page "/timer"
+
+<PageTitle>Таймер</PageTitle>
+
+<div class="page-container timer-container">
+    <h2>Таймер</h2>
+    
+    <div class="timer-card">
+        <div class="timer-display-wrapper">
+            <div class="timer-display">00:05:00</div>
+            <div class="timer-progress" title="Круговой индикатор прогресса"></div>
+        </div>
+        
+        <div class="timer-preset-buttons">
+            <button class="btn btn-timer-preset">5 минут</button>
+            <button class="btn btn-timer-preset">10 минут</button>
+            <button class="btn btn-timer-preset">15 минут</button>
+        </div>
+        
+        <div class="timer-task">
+            <label>Название задачи</label>
+            <input type="text" class="form-control" placeholder="Введите название задачи" />
+        </div>
+        
+        <div class="timer-controls">
+            <button class="btn btn-primary btn-timer-start">Старт</button>
+            <button class="btn btn-secondary btn-timer-pause" disabled>Пауза</button>
+            <button class="btn btn-outline btn-timer-reset">Сброс</button>
+        </div>
+    </div>
+</div>
